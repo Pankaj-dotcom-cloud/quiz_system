@@ -1,0 +1,11 @@
+{
+    "mcpServers": {
+        "laravel-boost": {
+            "command": "C:\\xampp\\php\\php.exe",
+            "args": [
+                "D:\\Project\\Laravel_Project\\quiz_system\\quiz_system\\artisan",
+                "boost:mcp"
+            ]
+        }
+    }
+}
